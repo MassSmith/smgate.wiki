@@ -21,13 +21,13 @@ TF卡插入树莓派，启动系统，用putty登录进系统。默认用户名�
 树莓派的IP可以进到路由器中查找。
 修改root账户密码：
 
-sudo passwd root
+`sudo passwd root`
 
 输入两次密码。
 
 开启root登录
 
-sudo nano /etc/ssh/sshd_config
+`sudo nano /etc/ssh/sshd_config`
 
 找到 PermitRootLogin without-password
 修改为：
