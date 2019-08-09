@@ -26,7 +26,7 @@ www.xxxxx.xxxx {
 
 -------------------------不包括这道分割线-------------------------------
 caddy -service install -agree -email www@xxxx.xxxx -conf /etc/caddy/Caddyfile
-
+以上 www.xxxx.xxx请替换为自己用的域名。
 注意在运行下面这个命令前，所用域名必须已经解析到当前所用的VPS的IP地址上，并且已经生效，也就是在VPS上运行ping www.xxxxx.xxx。可以得到VPS的当前IP地址。
 caddy -service start
 
