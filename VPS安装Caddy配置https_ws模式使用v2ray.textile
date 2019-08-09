@@ -23,7 +23,6 @@ www.xxxxx.xxxx {
     websocket
     header_upstream -Origin
   }
-
 -------------------------不包括这道分割线-------------------------------
 caddy -service install -agree -email www@xxxx.xxxx -conf /etc/caddy/Caddyfile
 以上 www.xxxx.xxx请替换为自己用的域名。
@@ -86,7 +85,6 @@ nano /etc/v2ray/config.json
      }
   ]
 }
-
 -------------------------不包括这道分割线-------------------------------
 测试配置文件
 /usr/bin/v2ray/v2ray -test -config=/etc/v2ray/config.json
