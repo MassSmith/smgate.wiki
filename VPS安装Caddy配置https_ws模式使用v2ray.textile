@@ -38,6 +38,7 @@ systemctl daemon-reload
 用以下命令控制：
 卸载Caddy服务：
 caddy -service uninstall 
+启动Caddy服务：
 caddy -service start 
 停止Caddy服务：
 caddy -service stop
