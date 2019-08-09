@@ -19,7 +19,7 @@ www.xxxxx.xxxx {
   log /var/log/caddy/caddy.log
   root /var/www
   tls www@xxxx.xxxx
-  proxy /v2rayWeb localhost:9999 {
+  proxy /v2ray localhost:9999 {
     websocket
     header_upstream -Origin
   }
