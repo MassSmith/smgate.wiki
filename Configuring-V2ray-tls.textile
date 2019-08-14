@@ -14,7 +14,7 @@ mkdir -p /var/www
 nano /etc/caddy/Caddyfile
 
 The file contents are as follows：
--———————————Does not include this dividing line———————————————-
+#-———————————Does not include this dividing line———————————————-
 www.xxxxx.xxxx {
 log /var/log/caddy/caddy.log
 root /var/www
@@ -24,7 +24,7 @@ websocket
 header_upstream Origin
 }
 }
--———————————-Does not include this dividing line———————————————-
+#-———————————-Does not include this dividing line———————————————-
 caddy -service install -agree -email www@xxxx.xxxx -conf /etc/caddy/Caddyfile
 
 Please replace the above www.xxxx.xxx with your own domain name.
@@ -69,7 +69,7 @@ apt install -y nano
 nano /etc/v2ray/config.json
 
 The file contents are as follows：
--—————————Does not include this dividing line————————
+#-—————————Does not include this dividing line————————
 
 {
 “inbounds”: [
@@ -101,7 +101,7 @@ The file contents are as follows：
 ]
 }
 
--———————————Does not include this dividing line———————————————-
+#-———————————Does not include this dividing line———————————————-
 Test configuration file
 
 /usr/bin/v2ray/v2ray -test -config=/etc/v2ray/config.json
