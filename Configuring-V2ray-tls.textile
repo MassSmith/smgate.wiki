@@ -69,6 +69,7 @@ nano /etc/v2ray/config.json
 
 The file contents are as follows：
 -—————————Does not include this dividing line————————
+
 {
 “inbounds”: [
 {
@@ -98,6 +99,7 @@ The file contents are as follows：
 }
 ]
 }
+
 -———————————Does not include this dividing line———————————————-
 Test configuration file
 
