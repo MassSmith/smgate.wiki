@@ -21,7 +21,7 @@ root /var/www
 tls www@xxxx.xxxx
 proxy /v2ray localhost:9999 {
 websocket
-header_upstream Origin
+header_upstream -Origin
 }
 }
 #-———————————-Does not include this dividing line———————————————-
